@@ -1,0 +1,8 @@
+backend/venv/
+__pycache__/
+*.pyc
+.env
+*.pkl
+*.joblib
+node_modules/
+dist/
