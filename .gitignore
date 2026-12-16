@@ -6,3 +6,6 @@ __pycache__/
 *.joblib
 node_modules/
 dist/
+
+# EcoTwin datasets
+backend/data/
