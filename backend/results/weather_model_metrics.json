@@ -1,0 +1,39 @@
+{
+    "project": "EcoTwin",
+    "model": "RandomForestRegressor",
+    "prediction_target": "next_hour_temperature_c",
+    "training_observations": 42042,
+    "testing_observations": 10512,
+    "cities": [
+        "Chennai",
+        "London",
+        "New Delhi",
+        "New York",
+        "Singapore",
+        "Tokyo"
+    ],
+    "features": [
+        "temperature_c",
+        "humidity_percent",
+        "precipitation_mm",
+        "wind_speed_kmh",
+        "hour",
+        "month",
+        "day_of_year",
+        "hour_sin",
+        "hour_cos",
+        "day_sin",
+        "day_cos",
+        "latitude",
+        "longitude"
+    ],
+    "metrics": {
+        "mae": 0.4675446200399696,
+        "rmse": 0.647502068919953,
+        "r2": 0.995377380150009,
+        "baseline_mae": 0.639783105022831,
+        "baseline_rmse": 0.8840965514743099
+    },
+    "validation": "Chronological 80/20 split per city",
+    "random_state": 42
+}

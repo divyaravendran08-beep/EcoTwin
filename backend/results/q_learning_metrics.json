@@ -1,0 +1,64 @@
+{
+    "project": "EcoTwin",
+    "algorithm": "Tabular Q-Learning",
+    "training_episodes": 600,
+    "evaluation_episodes": 50,
+    "learning_rate": 0.1,
+    "discount_factor": 0.95,
+    "final_epsilon": 0.05,
+    "average_training_reward_last_100": -96.38091061333328,
+    "learned_policy": {
+        "favorable": "eco_route",
+        "moderate": "eco_route",
+        "severe": "eco_route"
+    },
+    "q_table": {
+        "favorable": [
+            -19.267956326204647,
+            -19.134393765220658,
+            -19.35284866663552
+        ],
+        "moderate": [
+            -19.286372688248182,
+            -19.222840561373058,
+            -19.3236456386112
+        ],
+        "severe": [
+            -18.422316667727383,
+            -18.421659580124246,
+            -18.519594680607018
+        ]
+    },
+    "fixed_strategy_results": {
+        "standard_route": {
+            "average_reward": -1.0075246415999988,
+            "average_emissions": 100.51894079999995,
+            "average_delivery_hours": 24.3113644800001,
+            "average_cost": 1005.1894080000015
+        },
+        "eco_route": {
+            "average_reward": -0.9588116040000019,
+            "average_emissions": 78.24338000000023,
+            "average_delivery_hours": 27.755682239999814,
+            "average_cost": 1103.2433800000015
+        },
+        "express_route": {
+            "average_reward": -1.1524597740000013,
+            "average_emissions": 130.64867600000002,
+            "average_delivery_hours": 18.23352335999994,
+            "average_cost": 1356.4867599999911
+        }
+    },
+    "learned_policy_results": {
+        "average_reward": -0.9588116040000019,
+        "average_emissions": 78.24338000000023,
+        "average_delivery_hours": 27.755682239999814,
+        "average_cost": 1103.2433800000015,
+        "action_counts": {
+            "standard_route": 0,
+            "eco_route": 5000,
+            "express_route": 0
+        }
+    },
+    "simulation_note": "Route outcomes are illustrative simulation assumptions, not measured real-world transport data."
+}
