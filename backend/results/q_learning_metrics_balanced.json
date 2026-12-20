@@ -1,0 +1,202 @@
+{
+    "project": "EcoTwin",
+    "algorithm": "Tabular Q-Learning (one-step contextual decision formulation)",
+    "training_decisions": 12000,
+    "learning_rate": 0.1,
+    "discount_factor": 0.0,
+    "final_epsilon": 0.1,
+    "seed": 42,
+    "original_dataset_distribution": {
+        "favorable": 51808,
+        "moderate": 658,
+        "severe": 94
+    },
+    "training_state_visits": {
+        "favorable": 4000,
+        "moderate": 4000,
+        "severe": 4000
+    },
+    "training_action_visits": {
+        "favorable": {
+            "standard_route": 306,
+            "express_route": 277,
+            "eco_route": 3417
+        },
+        "moderate": {
+            "standard_route": 3089,
+            "express_route": 284,
+            "eco_route": 627
+        },
+        "severe": {
+            "express_route": 299,
+            "standard_route": 3421,
+            "eco_route": 280
+        }
+    },
+    "average_training_reward": -1.039602889111111,
+    "q_table": {
+        "favorable": [
+            -1.0075592674443812,
+            -0.9555100184845358,
+            -1.1530234030504996
+        ],
+        "moderate": [
+            -1.0410053401843802,
+            -1.0492161463389837,
+            -1.1861149522234822
+        ],
+        "severe": [
+            -1.0780501138011764,
+            -1.1311161749156025,
+            -1.2231729488795997
+        ]
+    },
+    "learned_policy": {
+        "favorable": "eco_route",
+        "moderate": "standard_route",
+        "severe": "standard_route"
+    },
+    "weather_specific_strategy_results": {
+        "favorable": {
+            "observation_count": 51808,
+            "strategies": {
+                "standard_route": {
+                    "average_reward": -1.007273188954087,
+                    "average_emissions": 100.50159923821288,
+                    "average_delivery_hours": 24.30095954292773,
+                    "average_cost": 1005.0159923821288
+                },
+                "eco_route": {
+                    "average_reward": -0.9581829723852171,
+                    "average_emissions": 78.13499523883056,
+                    "average_delivery_hours": 27.750479771463862,
+                    "average_cost": 1103.1349952388307
+                },
+                "express_route": {
+                    "average_reward": -1.1522104890493103,
+                    "average_emissions": 130.6269990477661,
+                    "average_delivery_hours": 18.2257196571958,
+                    "average_cost": 1356.2699904776612
+                }
+            }
+        },
+        "moderate": {
+            "observation_count": 658,
+            "strategies": {
+                "standard_route": {
+                    "average_reward": -1.0408591489361703,
+                    "average_emissions": 102.81787234042554,
+                    "average_delivery_hours": 25.69072340425532,
+                    "average_cost": 1028.1787234042554
+                },
+                "eco_route": {
+                    "average_reward": -1.0421478723404256,
+                    "average_emissions": 92.61170212765957,
+                    "average_delivery_hours": 28.44536170212766,
+                    "average_cost": 1117.6117021276596
+                },
+                "express_route": {
+                    "average_reward": -1.185506914893617,
+                    "average_emissions": 133.52234042553192,
+                    "average_delivery_hours": 19.26804255319149,
+                    "average_cost": 1385.223404255319
+                }
+            }
+        },
+        "severe": {
+            "observation_count": 94,
+            "strategies": {
+                "standard_route": {
+                    "average_reward": -1.0778902978723404,
+                    "average_emissions": 105.37174468085104,
+                    "average_delivery_hours": 27.223046808510635,
+                    "average_cost": 1053.7174468085109
+                },
+                "eco_route": {
+                    "average_reward": -1.134725744680851,
+                    "average_emissions": 108.57340425531915,
+                    "average_delivery_hours": 29.21152340425532,
+                    "average_cost": 1133.5734042553192
+                },
+                "express_route": {
+                    "average_reward": -1.2222188297872338,
+                    "average_emissions": 136.71468085106386,
+                    "average_delivery_hours": 20.417285106382977,
+                    "average_cost": 1417.1468085106385
+                }
+            }
+        }
+    },
+    "weather_specific_learned_policy_results": {
+        "favorable": {
+            "selected_action": "eco_route",
+            "q_values": {
+                "standard_route": -1.0075592674443812,
+                "eco_route": -0.9555100184845358,
+                "express_route": -1.1530234030504996
+            },
+            "metrics": {
+                "average_reward": -0.9581829723852171,
+                "average_emissions": 78.13499523883056,
+                "average_delivery_hours": 27.750479771463862,
+                "average_cost": 1103.1349952388307
+            }
+        },
+        "moderate": {
+            "selected_action": "standard_route",
+            "q_values": {
+                "standard_route": -1.0410053401843802,
+                "eco_route": -1.0492161463389837,
+                "express_route": -1.1861149522234822
+            },
+            "metrics": {
+                "average_reward": -1.0408591489361703,
+                "average_emissions": 102.81787234042554,
+                "average_delivery_hours": 25.69072340425532,
+                "average_cost": 1028.1787234042554
+            }
+        },
+        "severe": {
+            "selected_action": "standard_route",
+            "q_values": {
+                "standard_route": -1.0780501138011764,
+                "eco_route": -1.1311161749156025,
+                "express_route": -1.2231729488795997
+            },
+            "metrics": {
+                "average_reward": -1.0778902978723404,
+                "average_emissions": 105.37174468085104,
+                "average_delivery_hours": 27.223046808510635,
+                "average_cost": 1053.7174468085109
+            }
+        }
+    },
+    "overall_fixed_strategy_results": {
+        "standard_route": {
+            "average_reward": -1.0078199463723998,
+            "average_emissions": 100.53930664637241,
+            "average_delivery_hours": 24.32358398782344,
+            "average_cost": 1005.393066463724
+        },
+        "eco_route": {
+            "average_reward": -0.9595498659309993,
+            "average_emissions": 78.3706665398275,
+            "average_delivery_hours": 27.761791993911714,
+            "average_cost": 1103.3706665398277
+        },
+        "express_route": {
+            "average_reward": -1.1527525330416033,
+            "average_emissions": 130.67413330796552,
+            "average_delivery_hours": 18.24268799086758,
+            "average_cost": 1356.741333079655
+        }
+    },
+    "methodology_notes": [
+        "Training samples weather states equally.",
+        "Sampling repeats existing observations; it does not create new data.",
+        "The route action does not influence future weather.",
+        "A zero discount factor is used for immediate route decisions.",
+        "Route emissions, delivery times and costs are illustrative simulations.",
+        "Severe-weather results have limited real-world representativeness."
+    ]
+}

@@ -7,7 +7,8 @@ import numpy as np
 
 BASE_DIR = Path(__file__).resolve().parents[2]
 
-MODEL_PATH = BASE_DIR / "models" / "q_learning_agent.pkl"
+# Load the newly validated balanced Q-learning model.
+MODEL_PATH = BASE_DIR / "models" / "q_learning_agent_balanced.pkl"
 
 ACTIONS = {
     0: "standard_route",
@@ -24,14 +25,36 @@ def load_rl_model():
 
     if not MODEL_PATH.exists():
         raise FileNotFoundError(
-            f"Q-learning model not found: {MODEL_PATH}"
+            f"Balanced Q-learning model not found: {MODEL_PATH}"
         )
 
     with open(MODEL_PATH, "rb") as file:
         model_data = pickle.load(file)
 
-    if "q_table" not in model_data:
-        raise ValueError("Q-table missing from model.")
+    required_keys = [
+        "q_table",
+        "learned_policy",
+        "training_decisions"
+    ]
+
+    for key in required_keys:
+        if key not in model_data:
+            raise ValueError(
+                f"Required model field missing: {key}"
+            )
+
+    q_table = model_data["q_table"]
+
+    for state in ["favorable", "moderate", "severe"]:
+        if state not in q_table:
+            raise ValueError(
+                f"Weather state missing from Q-table: {state}"
+            )
+
+        if len(q_table[state]) != len(ACTIONS):
+            raise ValueError(
+                f"Invalid Q-values for weather state: {state}"
+            )
 
     return model_data
 
@@ -122,7 +145,7 @@ def recommend_route(precipitation_mm, wind_speed_kmh):
 
     return {
         "project": "EcoTwin",
-        "algorithm": "Tabular Q-Learning",
+        "algorithm": rl_model["algorithm"],
         "weather_state": state,
         "weather_severity": round(severity, 4),
         "recommended_action": best_action,
