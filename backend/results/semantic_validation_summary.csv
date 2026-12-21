@@ -1,0 +1,45 @@
+check,status,details
+Temperature range,PASS,Expected physical range: -90 to 60 Celsius
+Humidity range,PASS,Humidity must be between 0 and 100 percent
+Precipitation range,PASS,Precipitation cannot be negative
+Wind speed range,PASS,Wind speed cannot be negative
+Geographic coordinates,PASS,Latitude and longitude must be geographically valid
+Hour values,PASS,Hour must be between 0 and 23
+Month values,PASS,Month must be between 1 and 12
+Day of year,PASS,2025 is a non-leap year: day 1 to 365
+Hourly city coverage,PASS,"Cities: 6, Observations per city: {'Chennai': 8760, 'London': 8760, 'New Delhi': 8760, 'New York': 8760, 'Singapore': 8760, 'Tokyo': 8760}"
+Timestamp validity,PASS,All timestamps must belong to 2025
+City timestamp uniqueness,PASS,Duplicate city timestamp pairs: 0
+hour_sin range,PASS,Cyclical encoding must lie between -1 and 1
+hour_cos range,PASS,Cyclical encoding must lie between -1 and 1
+day_sin range,PASS,Cyclical encoding must lie between -1 and 1
+day_cos range,PASS,Cyclical encoding must lie between -1 and 1
+hour_sin formula,PASS,Maximum absolute error: 0.00000000
+hour_cos formula,PASS,Maximum absolute error: 0.00000000
+day_sin formula,PASS,Maximum absolute error: 0.00000000
+day_cos formula,PASS,Maximum absolute error: 0.00000000
+RL city indicators are binary,PASS,City indicator values must be 0 or 1
+RL city one-hot encoding,PASS,Exactly one city indicator should be active per row
+Weather and RL row alignment,PASS,"Matched rows: 52560, Total rows: 52560"
+RL temperature_c consistency,PASS,Maximum difference: 0.00000000
+RL humidity_percent consistency,PASS,Maximum difference: 0.00000000
+RL precipitation_mm consistency,PASS,Maximum difference: 0.00000000
+RL wind_speed_kmh consistency,PASS,Maximum difference: 0.00000000
+RL hour_sin consistency,PASS,Maximum difference: 0.00000000
+RL hour_cos consistency,PASS,Maximum difference: 0.00000000
+RL day_sin consistency,PASS,Maximum difference: 0.00000000
+RL day_cos consistency,PASS,Maximum difference: 0.00000000
+Non-negative city emissions,PASS,Emission values must not be negative
+City emissions total consistency,PASS,Maximum absolute difference: 0.0000 tCO2e
+City population and area,PASS,Population and area must be positive
+Per-person emissions consistency,PASS,Maximum difference: 0.00000000
+Per-area emissions consistency,PASS,Maximum difference: 0.00000000
+City and EDGAR records alignment,PASS,Matched records: 6
+EDGAR agriculture_ghg_tco2e consistency,PASS,Maximum difference: 0.0000
+EDGAR energy_ghg_tco2e consistency,PASS,Maximum difference: 0.0000
+EDGAR industry_ghg_tco2e consistency,PASS,Maximum difference: 0.0000
+EDGAR international_ghg_tco2e consistency,PASS,Maximum difference: 0.0000
+EDGAR residential_ghg_tco2e consistency,PASS,Maximum difference: 0.0000
+EDGAR transport_ghg_tco2e consistency,PASS,Maximum difference: 0.0000
+EDGAR waste_ghg_tco2e consistency,PASS,Maximum difference: 0.0000
+Sector percentage total,PASS,Percentage sum: 100.0000%

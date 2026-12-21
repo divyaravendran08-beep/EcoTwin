@@ -1,0 +1,230 @@
+{
+    "project": "EcoTwin",
+    "day": 8,
+    "validation_type": "Semantic Data Validation",
+    "total_checks": 44,
+    "passed": 44,
+    "review_required": 0,
+    "checks": [
+        {
+            "check": "Temperature range",
+            "status": "PASS",
+            "details": "Expected physical range: -90 to 60 Celsius"
+        },
+        {
+            "check": "Humidity range",
+            "status": "PASS",
+            "details": "Humidity must be between 0 and 100 percent"
+        },
+        {
+            "check": "Precipitation range",
+            "status": "PASS",
+            "details": "Precipitation cannot be negative"
+        },
+        {
+            "check": "Wind speed range",
+            "status": "PASS",
+            "details": "Wind speed cannot be negative"
+        },
+        {
+            "check": "Geographic coordinates",
+            "status": "PASS",
+            "details": "Latitude and longitude must be geographically valid"
+        },
+        {
+            "check": "Hour values",
+            "status": "PASS",
+            "details": "Hour must be between 0 and 23"
+        },
+        {
+            "check": "Month values",
+            "status": "PASS",
+            "details": "Month must be between 1 and 12"
+        },
+        {
+            "check": "Day of year",
+            "status": "PASS",
+            "details": "2025 is a non-leap year: day 1 to 365"
+        },
+        {
+            "check": "Hourly city coverage",
+            "status": "PASS",
+            "details": "Cities: 6, Observations per city: {'Chennai': 8760, 'London': 8760, 'New Delhi': 8760, 'New York': 8760, 'Singapore': 8760, 'Tokyo': 8760}"
+        },
+        {
+            "check": "Timestamp validity",
+            "status": "PASS",
+            "details": "All timestamps must belong to 2025"
+        },
+        {
+            "check": "City timestamp uniqueness",
+            "status": "PASS",
+            "details": "Duplicate city timestamp pairs: 0"
+        },
+        {
+            "check": "hour_sin range",
+            "status": "PASS",
+            "details": "Cyclical encoding must lie between -1 and 1"
+        },
+        {
+            "check": "hour_cos range",
+            "status": "PASS",
+            "details": "Cyclical encoding must lie between -1 and 1"
+        },
+        {
+            "check": "day_sin range",
+            "status": "PASS",
+            "details": "Cyclical encoding must lie between -1 and 1"
+        },
+        {
+            "check": "day_cos range",
+            "status": "PASS",
+            "details": "Cyclical encoding must lie between -1 and 1"
+        },
+        {
+            "check": "hour_sin formula",
+            "status": "PASS",
+            "details": "Maximum absolute error: 0.00000000"
+        },
+        {
+            "check": "hour_cos formula",
+            "status": "PASS",
+            "details": "Maximum absolute error: 0.00000000"
+        },
+        {
+            "check": "day_sin formula",
+            "status": "PASS",
+            "details": "Maximum absolute error: 0.00000000"
+        },
+        {
+            "check": "day_cos formula",
+            "status": "PASS",
+            "details": "Maximum absolute error: 0.00000000"
+        },
+        {
+            "check": "RL city indicators are binary",
+            "status": "PASS",
+            "details": "City indicator values must be 0 or 1"
+        },
+        {
+            "check": "RL city one-hot encoding",
+            "status": "PASS",
+            "details": "Exactly one city indicator should be active per row"
+        },
+        {
+            "check": "Weather and RL row alignment",
+            "status": "PASS",
+            "details": "Matched rows: 52560, Total rows: 52560"
+        },
+        {
+            "check": "RL temperature_c consistency",
+            "status": "PASS",
+            "details": "Maximum difference: 0.00000000"
+        },
+        {
+            "check": "RL humidity_percent consistency",
+            "status": "PASS",
+            "details": "Maximum difference: 0.00000000"
+        },
+        {
+            "check": "RL precipitation_mm consistency",
+            "status": "PASS",
+            "details": "Maximum difference: 0.00000000"
+        },
+        {
+            "check": "RL wind_speed_kmh consistency",
+            "status": "PASS",
+            "details": "Maximum difference: 0.00000000"
+        },
+        {
+            "check": "RL hour_sin consistency",
+            "status": "PASS",
+            "details": "Maximum difference: 0.00000000"
+        },
+        {
+            "check": "RL hour_cos consistency",
+            "status": "PASS",
+            "details": "Maximum difference: 0.00000000"
+        },
+        {
+            "check": "RL day_sin consistency",
+            "status": "PASS",
+            "details": "Maximum difference: 0.00000000"
+        },
+        {
+            "check": "RL day_cos consistency",
+            "status": "PASS",
+            "details": "Maximum difference: 0.00000000"
+        },
+        {
+            "check": "Non-negative city emissions",
+            "status": "PASS",
+            "details": "Emission values must not be negative"
+        },
+        {
+            "check": "City emissions total consistency",
+            "status": "PASS",
+            "details": "Maximum absolute difference: 0.0000 tCO2e"
+        },
+        {
+            "check": "City population and area",
+            "status": "PASS",
+            "details": "Population and area must be positive"
+        },
+        {
+            "check": "Per-person emissions consistency",
+            "status": "PASS",
+            "details": "Maximum difference: 0.00000000"
+        },
+        {
+            "check": "Per-area emissions consistency",
+            "status": "PASS",
+            "details": "Maximum difference: 0.00000000"
+        },
+        {
+            "check": "City and EDGAR records alignment",
+            "status": "PASS",
+            "details": "Matched records: 6"
+        },
+        {
+            "check": "EDGAR agriculture_ghg_tco2e consistency",
+            "status": "PASS",
+            "details": "Maximum difference: 0.0000"
+        },
+        {
+            "check": "EDGAR energy_ghg_tco2e consistency",
+            "status": "PASS",
+            "details": "Maximum difference: 0.0000"
+        },
+        {
+            "check": "EDGAR industry_ghg_tco2e consistency",
+            "status": "PASS",
+            "details": "Maximum difference: 0.0000"
+        },
+        {
+            "check": "EDGAR international_ghg_tco2e consistency",
+            "status": "PASS",
+            "details": "Maximum difference: 0.0000"
+        },
+        {
+            "check": "EDGAR residential_ghg_tco2e consistency",
+            "status": "PASS",
+            "details": "Maximum difference: 0.0000"
+        },
+        {
+            "check": "EDGAR transport_ghg_tco2e consistency",
+            "status": "PASS",
+            "details": "Maximum difference: 0.0000"
+        },
+        {
+            "check": "EDGAR waste_ghg_tco2e consistency",
+            "status": "PASS",
+            "details": "Maximum difference: 0.0000"
+        },
+        {
+            "check": "Sector percentage total",
+            "status": "PASS",
+            "details": "Percentage sum: 100.0000%"
+        }
+    ]
+}

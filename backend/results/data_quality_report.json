@@ -1,0 +1,319 @@
+[
+    {
+        "dataset": "cleaned_weather_2025.csv",
+        "status": "success",
+        "rows": 52560,
+        "columns": 16,
+        "column_names": [
+            "timestamp",
+            "city",
+            "country",
+            "latitude",
+            "longitude",
+            "temperature_c",
+            "humidity_percent",
+            "precipitation_mm",
+            "wind_speed_kmh",
+            "hour",
+            "month",
+            "day_of_year",
+            "hour_sin",
+            "hour_cos",
+            "day_sin",
+            "day_cos"
+        ],
+        "data_types": {
+            "timestamp": "str",
+            "city": "str",
+            "country": "str",
+            "latitude": "float64",
+            "longitude": "float64",
+            "temperature_c": "float64",
+            "humidity_percent": "int64",
+            "precipitation_mm": "float64",
+            "wind_speed_kmh": "float64",
+            "hour": "int64",
+            "month": "int64",
+            "day_of_year": "int64",
+            "hour_sin": "float64",
+            "hour_cos": "float64",
+            "day_sin": "float64",
+            "day_cos": "float64"
+        },
+        "missing_values": {},
+        "total_missing_values": 0,
+        "duplicate_rows": 0,
+        "numeric_columns": [
+            "latitude",
+            "longitude",
+            "temperature_c",
+            "humidity_percent",
+            "precipitation_mm",
+            "wind_speed_kmh",
+            "hour",
+            "month",
+            "day_of_year",
+            "hour_sin",
+            "hour_cos",
+            "day_sin",
+            "day_cos"
+        ],
+        "infinite_values": {},
+        "numeric_anomalies": {
+            "longitude": {
+                "negative_values": 17520
+            },
+            "temperature_c": {
+                "negative_values": 1534
+            },
+            "hour_sin": {
+                "negative_values": 24090
+            },
+            "hour_cos": {
+                "negative_values": 26280
+            },
+            "day_sin": {
+                "negative_values": 26208
+            },
+            "day_cos": {
+                "negative_values": 26208
+            }
+        },
+        "memory_usage_mb": 14.24
+    },
+    {
+        "dataset": "rl_observations_2025.csv",
+        "status": "success",
+        "rows": 52560,
+        "columns": 16,
+        "column_names": [
+            "timestamp",
+            "city",
+            "temperature_c",
+            "humidity_percent",
+            "precipitation_mm",
+            "wind_speed_kmh",
+            "hour_sin",
+            "hour_cos",
+            "day_sin",
+            "day_cos",
+            "city_Chennai",
+            "city_London",
+            "city_New Delhi",
+            "city_New York",
+            "city_Singapore",
+            "city_Tokyo"
+        ],
+        "data_types": {
+            "timestamp": "str",
+            "city": "str",
+            "temperature_c": "float64",
+            "humidity_percent": "int64",
+            "precipitation_mm": "float64",
+            "wind_speed_kmh": "float64",
+            "hour_sin": "float64",
+            "hour_cos": "float64",
+            "day_sin": "float64",
+            "day_cos": "float64",
+            "city_Chennai": "int64",
+            "city_London": "int64",
+            "city_New Delhi": "int64",
+            "city_New York": "int64",
+            "city_Singapore": "int64",
+            "city_Tokyo": "int64"
+        },
+        "missing_values": {},
+        "total_missing_values": 0,
+        "duplicate_rows": 0,
+        "numeric_columns": [
+            "temperature_c",
+            "humidity_percent",
+            "precipitation_mm",
+            "wind_speed_kmh",
+            "hour_sin",
+            "hour_cos",
+            "day_sin",
+            "day_cos",
+            "city_Chennai",
+            "city_London",
+            "city_New Delhi",
+            "city_New York",
+            "city_Singapore",
+            "city_Tokyo"
+        ],
+        "infinite_values": {},
+        "numeric_anomalies": {
+            "temperature_c": {
+                "negative_values": 1534
+            },
+            "hour_sin": {
+                "negative_values": 24090
+            },
+            "hour_cos": {
+                "negative_values": 26280
+            },
+            "day_sin": {
+                "negative_values": 26208
+            },
+            "day_cos": {
+                "negative_values": 26208
+            }
+        },
+        "memory_usage_mb": 11.85
+    },
+    {
+        "dataset": "city_environment_analysis.csv",
+        "status": "success",
+        "rows": 6,
+        "columns": 19,
+        "column_names": [
+            "city_id",
+            "city",
+            "country",
+            "area_km2",
+            "population",
+            "development_classification",
+            "ipcc_region",
+            "year",
+            "agriculture_ghg_tco2e",
+            "energy_ghg_tco2e",
+            "industry_ghg_tco2e",
+            "international_ghg_tco2e",
+            "residential_ghg_tco2e",
+            "transport_ghg_tco2e",
+            "waste_ghg_tco2e",
+            "total_ghg_tco2e",
+            "ghg_per_person_tco2e",
+            "ghg_per_km2_tco2e",
+            "highest_emission_sector"
+        ],
+        "data_types": {
+            "city_id": "int64",
+            "city": "str",
+            "country": "str",
+            "area_km2": "int64",
+            "population": "float64",
+            "development_classification": "str",
+            "ipcc_region": "str",
+            "year": "int64",
+            "agriculture_ghg_tco2e": "float64",
+            "energy_ghg_tco2e": "float64",
+            "industry_ghg_tco2e": "float64",
+            "international_ghg_tco2e": "float64",
+            "residential_ghg_tco2e": "float64",
+            "transport_ghg_tco2e": "float64",
+            "waste_ghg_tco2e": "float64",
+            "total_ghg_tco2e": "float64",
+            "ghg_per_person_tco2e": "float64",
+            "ghg_per_km2_tco2e": "float64",
+            "highest_emission_sector": "str"
+        },
+        "missing_values": {},
+        "total_missing_values": 0,
+        "duplicate_rows": 0,
+        "numeric_columns": [
+            "city_id",
+            "area_km2",
+            "population",
+            "year",
+            "agriculture_ghg_tco2e",
+            "energy_ghg_tco2e",
+            "industry_ghg_tco2e",
+            "international_ghg_tco2e",
+            "residential_ghg_tco2e",
+            "transport_ghg_tco2e",
+            "waste_ghg_tco2e",
+            "total_ghg_tco2e",
+            "ghg_per_person_tco2e",
+            "ghg_per_km2_tco2e"
+        ],
+        "infinite_values": {},
+        "numeric_anomalies": {},
+        "memory_usage_mb": 0.0
+    },
+    {
+        "dataset": "edgar_city_ghg_2024.csv",
+        "status": "success",
+        "rows": 6,
+        "columns": 15,
+        "column_names": [
+            "city_id",
+            "city",
+            "country",
+            "area_km2",
+            "population",
+            "development_classification",
+            "ipcc_region",
+            "year",
+            "agriculture_ghg_tco2e",
+            "energy_ghg_tco2e",
+            "industry_ghg_tco2e",
+            "international_ghg_tco2e",
+            "residential_ghg_tco2e",
+            "transport_ghg_tco2e",
+            "waste_ghg_tco2e"
+        ],
+        "data_types": {
+            "city_id": "int64",
+            "city": "str",
+            "country": "str",
+            "area_km2": "int64",
+            "population": "float64",
+            "development_classification": "str",
+            "ipcc_region": "str",
+            "year": "int64",
+            "agriculture_ghg_tco2e": "float64",
+            "energy_ghg_tco2e": "float64",
+            "industry_ghg_tco2e": "float64",
+            "international_ghg_tco2e": "float64",
+            "residential_ghg_tco2e": "float64",
+            "transport_ghg_tco2e": "float64",
+            "waste_ghg_tco2e": "float64"
+        },
+        "missing_values": {},
+        "total_missing_values": 0,
+        "duplicate_rows": 0,
+        "numeric_columns": [
+            "city_id",
+            "area_km2",
+            "population",
+            "year",
+            "agriculture_ghg_tco2e",
+            "energy_ghg_tco2e",
+            "industry_ghg_tco2e",
+            "international_ghg_tco2e",
+            "residential_ghg_tco2e",
+            "transport_ghg_tco2e",
+            "waste_ghg_tco2e"
+        ],
+        "infinite_values": {},
+        "numeric_anomalies": {},
+        "memory_usage_mb": 0.0
+    },
+    {
+        "dataset": "sector_environment_analysis.csv",
+        "status": "success",
+        "rows": 7,
+        "columns": 3,
+        "column_names": [
+            "sector",
+            "total_ghg_tco2e",
+            "percentage_of_all_city_totals"
+        ],
+        "data_types": {
+            "sector": "str",
+            "total_ghg_tco2e": "float64",
+            "percentage_of_all_city_totals": "float64"
+        },
+        "missing_values": {},
+        "total_missing_values": 0,
+        "duplicate_rows": 0,
+        "numeric_columns": [
+            "total_ghg_tco2e",
+            "percentage_of_all_city_totals"
+        ],
+        "infinite_values": {},
+        "numeric_anomalies": {},
+        "memory_usage_mb": 0.0
+    }
+]
