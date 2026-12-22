@@ -1,0 +1,16 @@
+check,status,details
+Required input columns,PASS,Missing columns: []
+Timestamp integrity,PASS,Invalid timestamps: 0
+City name integrity,PASS,Invalid city labels: 0
+Numeric feature integrity,PASS,Missing or invalid numeric cells: 0
+Infinite numeric values,PASS,Infinite values found: 0
+City timestamp uniqueness,PASS,Duplicate pairs: 0
+Chronological ordering,PASS,Rows sorted by city and timestamp
+Hourly timestamp continuity,PASS,Irregular intervals: 0
+Missing hourly intervals,PASS,Detected gaps: 0
+Feature generation completeness,PASS,Entirely missing features: []
+Engineered feature infinity check,PASS,Infinite values: 0
+Weekend indicator validity,PASS,is_weekend must contain only 0 or 1
+Quarter feature validity,PASS,Quarter values must be between 1 and 4
+hour_sin range,PASS,Expected range: -1 to 1
+hour_cos range,PASS,Expected range: -1 to 1

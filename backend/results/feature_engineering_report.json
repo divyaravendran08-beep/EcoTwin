@@ -1,0 +1,170 @@
+{
+    "project": "EcoTwin",
+    "day": 9,
+    "pipeline": "Environmental Feature Engineering",
+    "source_file": "C:\\Users\\madhu\\OneDrive\\Desktop\\EcoTwin\\backend\\data\\processed\\cleaned_weather_2025.csv",
+    "output_file": "C:\\Users\\madhu\\OneDrive\\Desktop\\EcoTwin\\backend\\data\\processed\\weather_features_2025.csv",
+    "original_rows": 52560,
+    "processed_rows": 52560,
+    "rows_preserved": true,
+    "city_count": 6,
+    "cities": [
+        "Chennai",
+        "London",
+        "New Delhi",
+        "New York",
+        "Singapore",
+        "Tokyo"
+    ],
+    "timestamp_start": "2025-01-01 00:00:00",
+    "timestamp_end": "2025-12-31 23:00:00",
+    "feature_count": 26,
+    "engineered_features": [
+        "temperature_c_lag_1h",
+        "temperature_c_lag_3h",
+        "temperature_c_lag_6h",
+        "temperature_c_lag_24h",
+        "humidity_percent_lag_1h",
+        "humidity_percent_lag_3h",
+        "humidity_percent_lag_6h",
+        "humidity_percent_lag_24h",
+        "precipitation_mm_lag_1h",
+        "precipitation_mm_lag_3h",
+        "precipitation_mm_lag_6h",
+        "precipitation_mm_lag_24h",
+        "wind_speed_kmh_lag_1h",
+        "wind_speed_kmh_lag_3h",
+        "wind_speed_kmh_lag_6h",
+        "wind_speed_kmh_lag_24h",
+        "temperature_rolling_mean_3h",
+        "temperature_rolling_mean_24h",
+        "temperature_rolling_std_24h",
+        "humidity_rolling_mean_24h",
+        "precipitation_rolling_sum_24h",
+        "temperature_change_1h",
+        "temperature_change_24h",
+        "day_of_week",
+        "is_weekend",
+        "quarter"
+    ],
+    "feature_missing_values": {
+        "temperature_c_lag_1h": 6,
+        "temperature_c_lag_3h": 18,
+        "temperature_c_lag_6h": 36,
+        "temperature_c_lag_24h": 144,
+        "humidity_percent_lag_1h": 6,
+        "humidity_percent_lag_3h": 18,
+        "humidity_percent_lag_6h": 36,
+        "humidity_percent_lag_24h": 144,
+        "precipitation_mm_lag_1h": 6,
+        "precipitation_mm_lag_3h": 18,
+        "precipitation_mm_lag_6h": 36,
+        "precipitation_mm_lag_24h": 144,
+        "wind_speed_kmh_lag_1h": 6,
+        "wind_speed_kmh_lag_3h": 18,
+        "wind_speed_kmh_lag_6h": 36,
+        "wind_speed_kmh_lag_24h": 144,
+        "temperature_rolling_mean_3h": 18,
+        "temperature_rolling_mean_24h": 144,
+        "temperature_rolling_std_24h": 144,
+        "humidity_rolling_mean_24h": 144,
+        "precipitation_rolling_sum_24h": 144,
+        "temperature_change_1h": 6,
+        "temperature_change_24h": 144,
+        "day_of_week": 0,
+        "is_weekend": 0,
+        "quarter": 0
+    },
+    "continuity_audit": {
+        "records_per_city": {
+            "Chennai": 8760,
+            "London": 8760,
+            "New Delhi": 8760,
+            "New York": 8760,
+            "Singapore": 8760,
+            "Tokyo": 8760
+        },
+        "irregular_intervals": 0,
+        "missing_hour_gaps": 0
+    },
+    "total_checks": 15,
+    "passed": 15,
+    "review_required": 0,
+    "checks": [
+        {
+            "check": "Required input columns",
+            "status": "PASS",
+            "details": "Missing columns: []"
+        },
+        {
+            "check": "Timestamp integrity",
+            "status": "PASS",
+            "details": "Invalid timestamps: 0"
+        },
+        {
+            "check": "City name integrity",
+            "status": "PASS",
+            "details": "Invalid city labels: 0"
+        },
+        {
+            "check": "Numeric feature integrity",
+            "status": "PASS",
+            "details": "Missing or invalid numeric cells: 0"
+        },
+        {
+            "check": "Infinite numeric values",
+            "status": "PASS",
+            "details": "Infinite values found: 0"
+        },
+        {
+            "check": "City timestamp uniqueness",
+            "status": "PASS",
+            "details": "Duplicate pairs: 0"
+        },
+        {
+            "check": "Chronological ordering",
+            "status": "PASS",
+            "details": "Rows sorted by city and timestamp"
+        },
+        {
+            "check": "Hourly timestamp continuity",
+            "status": "PASS",
+            "details": "Irregular intervals: 0"
+        },
+        {
+            "check": "Missing hourly intervals",
+            "status": "PASS",
+            "details": "Detected gaps: 0"
+        },
+        {
+            "check": "Feature generation completeness",
+            "status": "PASS",
+            "details": "Entirely missing features: []"
+        },
+        {
+            "check": "Engineered feature infinity check",
+            "status": "PASS",
+            "details": "Infinite values: 0"
+        },
+        {
+            "check": "Weekend indicator validity",
+            "status": "PASS",
+            "details": "is_weekend must contain only 0 or 1"
+        },
+        {
+            "check": "Quarter feature validity",
+            "status": "PASS",
+            "details": "Quarter values must be between 1 and 4"
+        },
+        {
+            "check": "hour_sin range",
+            "status": "PASS",
+            "details": "Expected range: -1 to 1"
+        },
+        {
+            "check": "hour_cos range",
+            "status": "PASS",
+            "details": "Expected range: -1 to 1"
+        }
+    ]
+}
