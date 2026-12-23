@@ -1,0 +1,18 @@
+check,status,details
+Input dataset loaded,PASS,Input: weather_features_2025.csv
+Required columns present,PASS,Required columns: 7
+Original row count preserved,PASS,"Original=52560, processed=52560"
+Expected Day 9 row count,PASS,"Expected=52560, actual=52560"
+Expected city count,PASS,"Expected=6, actual=6"
+Timestamp validity,PASS,Invalid timestamps: 0
+Environmental input completeness,PASS,Missing numeric values: 0
+Environmental input infinity check,PASS,Infinite environmental values must not exist.
+Environmental state validity,PASS,"Observed states: ['favorable', 'moderate', 'severe']"
+Severity score validity,PASS,"Observed scores: [np.int64(0), np.int64(1), np.int64(2)]"
+Temperature condition completeness,PASS,Temperature classifications present.
+Humidity condition completeness,PASS,Humidity classifications present.
+Rain condition completeness,PASS,Rain classifications present.
+Wind condition completeness,PASS,Wind classifications present.
+City timestamp uniqueness,PASS,Duplicate city/timestamp pairs: 0
+State transition completeness,PASS,Every row has a transition label.
+City chronological ordering,PASS,Records are chronological within each city.
