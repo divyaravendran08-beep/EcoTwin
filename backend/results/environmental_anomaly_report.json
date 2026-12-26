@@ -1,0 +1,325 @@
+{
+    "project": "EcoTwin",
+    "day": 12,
+    "pipeline": "Environmental Risk Intelligence and Anomaly Detection Engine",
+    "generated_at_utc": "2026-12-26T14:29:31.833712+00:00",
+    "algorithm": "IsolationForest",
+    "learning_type": "Unsupervised Machine Learning",
+    "model_strategy": "Independent anomaly models for each city",
+    "dataset": {
+        "source_file": "C:\\Users\\madhu\\OneDrive\\Desktop\\EcoTwin\\backend\\data\\processed\\environmental_states_2025.csv",
+        "records": 52560,
+        "cities": [
+            "Chennai",
+            "London",
+            "New Delhi",
+            "New York",
+            "Singapore",
+            "Tokyo"
+        ],
+        "city_count": 6,
+        "features_used": [
+            "temperature_c",
+            "humidity_percent",
+            "precipitation_mm",
+            "wind_speed_kmh",
+            "temperature_c_lag_1h",
+            "temperature_c_lag_24h",
+            "temperature_rolling_mean_24h",
+            "temperature_rolling_std_24h",
+            "humidity_rolling_mean_24h",
+            "precipitation_rolling_sum_24h",
+            "temperature_change_1h",
+            "temperature_change_24h",
+            "severity_score"
+        ],
+        "feature_count": 13,
+        "timestamp_start": "2025-01-01 00:00:00",
+        "timestamp_end": "2025-12-31 23:00:00"
+    },
+    "model_configuration": {
+        "estimators": 200,
+        "contamination": 0.02,
+        "random_state": 42,
+        "model_count": 6
+    },
+    "anomaly_results": {
+        "total_records": 52560,
+        "anomaly_records": 1056,
+        "normal_records": 51504,
+        "not_evaluated_records": 0,
+        "anomaly_percentage": 2.0091,
+        "normal_percentage": 97.9909
+    },
+    "city_risk_analysis": [
+        {
+            "city": "Chennai",
+            "country": "India",
+            "total_records": 8760,
+            "anomaly_records": 176,
+            "normal_records": 8584,
+            "anomaly_percentage": 2.0091,
+            "high_risk_anomaly_records": 18,
+            "moderate_risk_anomaly_records": 70,
+            "low_risk_anomaly_records": 88,
+            "mean_anomaly_strength": 0.034136,
+            "max_anomaly_strength": 0.135162,
+            "mean_temperature_c": 28.43516,
+            "mean_humidity_percent": 72.088584,
+            "total_precipitation_mm": 1706.1,
+            "mean_wind_speed_kmh": 10.675011,
+            "highest_anomaly_feature": "precipitation_rolling_sum_24h"
+        },
+        {
+            "city": "London",
+            "country": "United Kingdom",
+            "total_records": 8760,
+            "anomaly_records": 176,
+            "normal_records": 8584,
+            "anomaly_percentage": 2.0091,
+            "high_risk_anomaly_records": 18,
+            "moderate_risk_anomaly_records": 70,
+            "low_risk_anomaly_records": 88,
+            "mean_anomaly_strength": 0.031098,
+            "max_anomaly_strength": 0.112176,
+            "mean_temperature_c": 12.488413,
+            "mean_humidity_percent": 73.587785,
+            "total_precipitation_mm": 613.4,
+            "mean_wind_speed_kmh": 10.924349,
+            "highest_anomaly_feature": "precipitation_mm"
+        },
+        {
+            "city": "New Delhi",
+            "country": "India",
+            "total_records": 8760,
+            "anomaly_records": 176,
+            "normal_records": 8584,
+            "anomaly_percentage": 2.0091,
+            "high_risk_anomaly_records": 18,
+            "moderate_risk_anomaly_records": 70,
+            "low_risk_anomaly_records": 88,
+            "mean_anomaly_strength": 0.020924,
+            "max_anomaly_strength": 0.076808,
+            "mean_temperature_c": 25.376918,
+            "mean_humidity_percent": 60.64258,
+            "total_precipitation_mm": 716.0,
+            "mean_wind_speed_kmh": 6.642169,
+            "highest_anomaly_feature": "precipitation_mm"
+        },
+        {
+            "city": "New York",
+            "country": "USA",
+            "total_records": 8760,
+            "anomaly_records": 176,
+            "normal_records": 8584,
+            "anomaly_percentage": 2.0091,
+            "high_risk_anomaly_records": 18,
+            "moderate_risk_anomaly_records": 70,
+            "low_risk_anomaly_records": 88,
+            "mean_anomaly_strength": 0.025315,
+            "max_anomaly_strength": 0.095174,
+            "mean_temperature_c": 12.405571,
+            "mean_humidity_percent": 66.100114,
+            "total_precipitation_mm": 1122.0,
+            "mean_wind_speed_kmh": 9.906279,
+            "highest_anomaly_feature": "precipitation_mm"
+        },
+        {
+            "city": "Singapore",
+            "country": "Singapore",
+            "total_records": 8760,
+            "anomaly_records": 176,
+            "normal_records": 8584,
+            "anomaly_percentage": 2.0091,
+            "high_risk_anomaly_records": 18,
+            "moderate_risk_anomaly_records": 70,
+            "low_risk_anomaly_records": 88,
+            "mean_anomaly_strength": 0.049111,
+            "max_anomaly_strength": 0.147893,
+            "mean_temperature_c": 26.595925,
+            "mean_humidity_percent": 84.001027,
+            "total_precipitation_mm": 2873.8,
+            "mean_wind_speed_kmh": 6.274098,
+            "highest_anomaly_feature": "precipitation_rolling_sum_24h"
+        },
+        {
+            "city": "Tokyo",
+            "country": "Japan",
+            "total_records": 8760,
+            "anomaly_records": 176,
+            "normal_records": 8584,
+            "anomaly_percentage": 2.0091,
+            "high_risk_anomaly_records": 18,
+            "moderate_risk_anomaly_records": 70,
+            "low_risk_anomaly_records": 88,
+            "mean_anomaly_strength": 0.026873,
+            "max_anomaly_strength": 0.11766,
+            "mean_temperature_c": 16.769269,
+            "mean_humidity_percent": 68.492237,
+            "total_precipitation_mm": 1322.1,
+            "mean_wind_speed_kmh": 7.949954,
+            "highest_anomaly_feature": "precipitation_mm"
+        }
+    ],
+    "monthly_risk_analysis": {
+        "records": 72,
+        "months_analyzed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+        ]
+    },
+    "dominant_anomaly_features": {
+        "total_anomalies": 1056,
+        "feature_counts": {
+            "precipitation_rolling_sum_24h": 330,
+            "precipitation_mm": 319,
+            "temperature_change_24h": 87,
+            "wind_speed_kmh": 61,
+            "temperature_c_lag_1h": 49,
+            "temperature_change_1h": 45,
+            "severity_score": 42,
+            "temperature_c": 38,
+            "humidity_rolling_mean_24h": 31,
+            "temperature_c_lag_24h": 30,
+            "humidity_percent": 17,
+            "temperature_rolling_std_24h": 4,
+            "temperature_rolling_mean_24h": 3
+        },
+        "feature_percentages": {
+            "precipitation_rolling_sum_24h": 31.25,
+            "precipitation_mm": 30.2083,
+            "temperature_change_24h": 8.2386,
+            "wind_speed_kmh": 5.7765,
+            "temperature_c_lag_1h": 4.6402,
+            "temperature_change_1h": 4.2614,
+            "severity_score": 3.9773,
+            "temperature_c": 3.5985,
+            "humidity_rolling_mean_24h": 2.9356,
+            "temperature_c_lag_24h": 2.8409,
+            "humidity_percent": 1.6098,
+            "temperature_rolling_std_24h": 0.3788,
+            "temperature_rolling_mean_24h": 0.2841
+        }
+    },
+    "highest_anomaly_city": {
+        "city": "Chennai",
+        "anomaly_percentage": 2.0091,
+        "anomaly_records": 176
+    },
+    "validation": {
+        "total_checks": 11,
+        "passed": 11,
+        "failed": 0,
+        "checks": [
+            {
+                "check": "Input record count preserved",
+                "status": "PASS",
+                "details": "Records: 52560"
+            },
+            {
+                "check": "Six city datasets analyzed",
+                "status": "PASS",
+                "details": "Cities: 6"
+            },
+            {
+                "check": "All predictions valid",
+                "status": "PASS",
+                "details": "Predictions use supported labels"
+            },
+            {
+                "check": "All anomaly scores finite",
+                "status": "PASS",
+                "details": "Non-finite scores excluded"
+            },
+            {
+                "check": "Anomaly scores populated",
+                "status": "PASS",
+                "details": "Model produced anomaly scores"
+            },
+            {
+                "check": "Risk categories valid",
+                "status": "PASS",
+                "details": "Risk categories valid"
+            },
+            {
+                "check": "City summary complete",
+                "status": "PASS",
+                "details": "City summary rows: 6"
+            },
+            {
+                "check": "Monthly analytics complete",
+                "status": "PASS",
+                "details": "Monthly rows: 72"
+            },
+            {
+                "check": "Anomaly counts consistent",
+                "status": "PASS",
+                "details": "City anomaly totals match dataset"
+            },
+            {
+                "check": "No duplicate city timestamps",
+                "status": "PASS",
+                "details": "City timestamps unique"
+            },
+            {
+                "check": "Model score direction consistent",
+                "status": "PASS",
+                "details": "Anomalies generally have higher anomaly strength"
+            }
+        ]
+    },
+    "model_metadata": {
+        "project": "EcoTwin",
+        "day": 12,
+        "algorithm": "IsolationForest",
+        "learning_type": "Unsupervised machine learning",
+        "model_strategy": "City-specific environmental baseline",
+        "estimators": 200,
+        "contamination": 0.02,
+        "random_state": 42,
+        "features": [
+            "temperature_c",
+            "humidity_percent",
+            "precipitation_mm",
+            "wind_speed_kmh",
+            "temperature_c_lag_1h",
+            "temperature_c_lag_24h",
+            "temperature_rolling_mean_24h",
+            "temperature_rolling_std_24h",
+            "humidity_rolling_mean_24h",
+            "precipitation_rolling_sum_24h",
+            "temperature_change_1h",
+            "temperature_change_24h",
+            "severity_score"
+        ],
+        "cities_trained": [
+            "Chennai",
+            "London",
+            "New Delhi",
+            "New York",
+            "Singapore",
+            "Tokyo"
+        ],
+        "model_count": 6,
+        "training_method": "Retrospective fitting and scoring on the 2025 city datasets",
+        "generated_at_utc": "2026-12-26T14:29:30.682936+00:00",
+        "model_persistence": "Models are trained in memory. This pipeline does not save model objects."
+    },
+    "outputs": {
+        "anomaly_records": "C:\\Users\\madhu\\OneDrive\\Desktop\\EcoTwin\\backend\\results\\environmental_anomaly_records.csv",
+        "city_risk_summary": "C:\\Users\\madhu\\OneDrive\\Desktop\\EcoTwin\\backend\\results\\city_environmental_risk_summary.csv",
+        "monthly_risk_trends": "C:\\Users\\madhu\\OneDrive\\Desktop\\EcoTwin\\backend\\results\\monthly_environmental_risk_trends.csv",
+        "validation_report": "C:\\Users\\madhu\\OneDrive\\Desktop\\EcoTwin\\backend\\results\\environmental_anomaly_validation.json",
+        "model_metadata": "C:\\Users\\madhu\\OneDrive\\Desktop\\EcoTwin\\backend\\results\\environmental_anomaly_model_metadata.json"
+    }
+}

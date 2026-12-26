@@ -1,0 +1,7 @@
+city,country,total_records,anomaly_records,normal_records,anomaly_percentage,high_risk_anomaly_records,moderate_risk_anomaly_records,low_risk_anomaly_records,mean_anomaly_strength,max_anomaly_strength,mean_temperature_c,mean_humidity_percent,total_precipitation_mm,mean_wind_speed_kmh,highest_anomaly_feature
+Chennai,India,8760,176,8584,2.0091,18,70,88,0.034136,0.135162,28.43516,72.088584,1706.1,10.675011,precipitation_rolling_sum_24h
+London,United Kingdom,8760,176,8584,2.0091,18,70,88,0.031098,0.112176,12.488413,73.587785,613.4,10.924349,precipitation_mm
+New Delhi,India,8760,176,8584,2.0091,18,70,88,0.020924,0.076808,25.376918,60.64258,716.0,6.642169,precipitation_mm
+New York,USA,8760,176,8584,2.0091,18,70,88,0.025315,0.095174,12.405571,66.100114,1122.0,9.906279,precipitation_mm
+Singapore,Singapore,8760,176,8584,2.0091,18,70,88,0.049111,0.147893,26.595925,84.001027,2873.8,6.274098,precipitation_rolling_sum_24h
+Tokyo,Japan,8760,176,8584,2.0091,18,70,88,0.026873,0.11766,16.769269,68.492237,1322.1,7.949954,precipitation_mm

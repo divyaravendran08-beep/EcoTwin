@@ -1,0 +1,62 @@
+{
+    "total_checks": 11,
+    "passed": 11,
+    "failed": 0,
+    "checks": [
+        {
+            "check": "Input record count preserved",
+            "status": "PASS",
+            "details": "Records: 52560"
+        },
+        {
+            "check": "Six city datasets analyzed",
+            "status": "PASS",
+            "details": "Cities: 6"
+        },
+        {
+            "check": "All predictions valid",
+            "status": "PASS",
+            "details": "Predictions use supported labels"
+        },
+        {
+            "check": "All anomaly scores finite",
+            "status": "PASS",
+            "details": "Non-finite scores excluded"
+        },
+        {
+            "check": "Anomaly scores populated",
+            "status": "PASS",
+            "details": "Model produced anomaly scores"
+        },
+        {
+            "check": "Risk categories valid",
+            "status": "PASS",
+            "details": "Risk categories valid"
+        },
+        {
+            "check": "City summary complete",
+            "status": "PASS",
+            "details": "City summary rows: 6"
+        },
+        {
+            "check": "Monthly analytics complete",
+            "status": "PASS",
+            "details": "Monthly rows: 72"
+        },
+        {
+            "check": "Anomaly counts consistent",
+            "status": "PASS",
+            "details": "City anomaly totals match dataset"
+        },
+        {
+            "check": "No duplicate city timestamps",
+            "status": "PASS",
+            "details": "City timestamps unique"
+        },
+        {
+            "check": "Model score direction consistent",
+            "status": "PASS",
+            "details": "Anomalies generally have higher anomaly strength"
+        }
+    ]
+}

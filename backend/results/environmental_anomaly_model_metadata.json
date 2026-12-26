@@ -1,0 +1,37 @@
+{
+    "project": "EcoTwin",
+    "day": 12,
+    "algorithm": "IsolationForest",
+    "learning_type": "Unsupervised machine learning",
+    "model_strategy": "City-specific environmental baseline",
+    "estimators": 200,
+    "contamination": 0.02,
+    "random_state": 42,
+    "features": [
+        "temperature_c",
+        "humidity_percent",
+        "precipitation_mm",
+        "wind_speed_kmh",
+        "temperature_c_lag_1h",
+        "temperature_c_lag_24h",
+        "temperature_rolling_mean_24h",
+        "temperature_rolling_std_24h",
+        "humidity_rolling_mean_24h",
+        "precipitation_rolling_sum_24h",
+        "temperature_change_1h",
+        "temperature_change_24h",
+        "severity_score"
+    ],
+    "cities_trained": [
+        "Chennai",
+        "London",
+        "New Delhi",
+        "New York",
+        "Singapore",
+        "Tokyo"
+    ],
+    "model_count": 6,
+    "training_method": "Retrospective fitting and scoring on the 2025 city datasets",
+    "generated_at_utc": "2026-12-26T14:29:30.682936+00:00",
+    "model_persistence": "Models are trained in memory. This pipeline does not save model objects."
+}
