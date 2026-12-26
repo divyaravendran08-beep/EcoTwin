@@ -1,0 +1,390 @@
+{
+    "project": "EcoTwin",
+    "day": 11,
+    "pipeline": "Environmental Intelligence Analytics Engine",
+    "generated_at_utc": "2026-12-26T14:27:23.856124+00:00",
+    "source_file": "C:\\Users\\madhu\\OneDrive\\Desktop\\EcoTwin\\backend\\data\\processed\\environmental_states_2025.csv",
+    "total_records": 52560,
+    "total_features": 53,
+    "city_count": 6,
+    "cities": [
+        "Chennai",
+        "London",
+        "New Delhi",
+        "New York",
+        "Singapore",
+        "Tokyo"
+    ],
+    "timestamp_start": "2025-01-01 00:00:00",
+    "timestamp_end": "2025-12-31 23:00:00",
+    "state_distribution": {
+        "favorable": {
+            "records": 19512,
+            "percentage": 37.1233
+        },
+        "moderate": {
+            "records": 31696,
+            "percentage": 60.3044
+        },
+        "severe": {
+            "records": 1352,
+            "percentage": 2.5723
+        }
+    },
+    "city_intelligence": [
+        {
+            "city": "New Delhi",
+            "country": "India",
+            "records": 8760,
+            "favorable_records": 3523,
+            "moderate_records": 4506,
+            "severe_records": 731,
+            "favorable_percentage": 40.2169,
+            "moderate_percentage": 51.4384,
+            "severe_percentage": 8.3447,
+            "state_transitions": 848,
+            "state_change_rate_percentage": 9.6815,
+            "mean_temperature_c": 25.3769,
+            "mean_humidity_percent": 60.6426,
+            "total_precipitation_mm": 716.0,
+            "mean_wind_speed_kmh": 6.6422,
+            "max_temperature_c": 43.8,
+            "min_temperature_c": 7.9,
+            "max_humidity_percent": 100.0,
+            "max_wind_speed_kmh": 25.8,
+            "mean_severity_score": 0.6813
+        },
+        {
+            "city": "Chennai",
+            "country": "India",
+            "records": 8760,
+            "favorable_records": 2054,
+            "moderate_records": 6306,
+            "severe_records": 400,
+            "favorable_percentage": 23.4475,
+            "moderate_percentage": 71.9863,
+            "severe_percentage": 4.5662,
+            "state_transitions": 1121,
+            "state_change_rate_percentage": 12.7983,
+            "mean_temperature_c": 28.4352,
+            "mean_humidity_percent": 72.0886,
+            "total_precipitation_mm": 1706.1,
+            "mean_wind_speed_kmh": 10.675,
+            "max_temperature_c": 39.9,
+            "min_temperature_c": 19.9,
+            "max_humidity_percent": 100.0,
+            "max_wind_speed_kmh": 36.4,
+            "mean_severity_score": 0.8112
+        },
+        {
+            "city": "Tokyo",
+            "country": "Japan",
+            "records": 8760,
+            "favorable_records": 4142,
+            "moderate_records": 4487,
+            "severe_records": 131,
+            "favorable_percentage": 47.2831,
+            "moderate_percentage": 51.2215,
+            "severe_percentage": 1.4954,
+            "state_transitions": 801,
+            "state_change_rate_percentage": 9.1449,
+            "mean_temperature_c": 16.7693,
+            "mean_humidity_percent": 68.4922,
+            "total_precipitation_mm": 1322.1,
+            "mean_wind_speed_kmh": 7.95,
+            "max_temperature_c": 38.6,
+            "min_temperature_c": -1.8,
+            "max_humidity_percent": 100.0,
+            "max_wind_speed_kmh": 31.4,
+            "mean_severity_score": 0.5421
+        },
+        {
+            "city": "New York",
+            "country": "USA",
+            "records": 8760,
+            "favorable_records": 5197,
+            "moderate_records": 3503,
+            "severe_records": 60,
+            "favorable_percentage": 59.3265,
+            "moderate_percentage": 39.9886,
+            "severe_percentage": 0.6849,
+            "state_transitions": 731,
+            "state_change_rate_percentage": 8.3457,
+            "mean_temperature_c": 12.4056,
+            "mean_humidity_percent": 66.1001,
+            "total_precipitation_mm": 1122.0,
+            "mean_wind_speed_kmh": 9.9063,
+            "max_temperature_c": 40.3,
+            "min_temperature_c": -16.8,
+            "max_humidity_percent": 100.0,
+            "max_wind_speed_kmh": 30.6,
+            "mean_severity_score": 0.4136
+        },
+        {
+            "city": "Singapore",
+            "country": "Singapore",
+            "records": 8760,
+            "favorable_records": 976,
+            "moderate_records": 7754,
+            "severe_records": 30,
+            "favorable_percentage": 11.1416,
+            "moderate_percentage": 88.516,
+            "severe_percentage": 0.3425,
+            "state_transitions": 1101,
+            "state_change_rate_percentage": 12.5699,
+            "mean_temperature_c": 26.5959,
+            "mean_humidity_percent": 84.001,
+            "total_precipitation_mm": 2873.8,
+            "mean_wind_speed_kmh": 6.2741,
+            "max_temperature_c": 33.9,
+            "min_temperature_c": 21.5,
+            "max_humidity_percent": 100.0,
+            "max_wind_speed_kmh": 22.3,
+            "mean_severity_score": 0.892
+        },
+        {
+            "city": "London",
+            "country": "United Kingdom",
+            "records": 8760,
+            "favorable_records": 3620,
+            "moderate_records": 5140,
+            "severe_records": 0,
+            "favorable_percentage": 41.3242,
+            "moderate_percentage": 58.6758,
+            "severe_percentage": 0.0,
+            "state_transitions": 638,
+            "state_change_rate_percentage": 7.2839,
+            "mean_temperature_c": 12.4884,
+            "mean_humidity_percent": 73.5878,
+            "total_precipitation_mm": 613.4,
+            "mean_wind_speed_kmh": 10.9243,
+            "max_temperature_c": 33.6,
+            "min_temperature_c": -4.4,
+            "max_humidity_percent": 100.0,
+            "max_wind_speed_kmh": 33.5,
+            "mean_severity_score": 0.5868
+        }
+    ],
+    "monthly_trends": {
+        "records": 72,
+        "months_analyzed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+        ]
+    },
+    "state_transition_analysis": {
+        "total_transitions": 52554,
+        "transition_counts": {
+            "favorable->favorable": {
+                "count": 17179,
+                "percentage": 32.6883
+            },
+            "favorable->moderate": {
+                "count": 2327,
+                "percentage": 4.4278
+            },
+            "favorable->severe": {
+                "count": 5,
+                "percentage": 0.0095
+            },
+            "moderate->favorable": {
+                "count": 2325,
+                "percentage": 4.424
+            },
+            "moderate->moderate": {
+                "count": 29077,
+                "percentage": 55.3279
+            },
+            "moderate->severe": {
+                "count": 289,
+                "percentage": 0.5499
+            },
+            "severe->favorable": {
+                "count": 7,
+                "percentage": 0.0133
+            },
+            "severe->moderate": {
+                "count": 287,
+                "percentage": 0.5461
+            },
+            "severe->severe": {
+                "count": 1058,
+                "percentage": 2.0132
+            }
+        },
+        "transition_matrix": {
+            "favorable": {
+                "favorable": 17179,
+                "moderate": 2325,
+                "severe": 7
+            },
+            "moderate": {
+                "favorable": 2327,
+                "moderate": 29077,
+                "severe": 287
+            },
+            "severe": {
+                "favorable": 5,
+                "moderate": 289,
+                "severe": 1058
+            }
+        }
+    },
+    "severe_event_analysis": {
+        "total_events": 294,
+        "total_severe_hours": 1352,
+        "city_event_summary": {
+            "Chennai": {
+                "event_count": 114,
+                "total_severe_event_hours": 400,
+                "longest_severe_event_hours": 8
+            },
+            "London": {
+                "event_count": 0,
+                "total_severe_event_hours": 0,
+                "longest_severe_event_hours": 0
+            },
+            "New Delhi": {
+                "event_count": 103,
+                "total_severe_event_hours": 731,
+                "longest_severe_event_hours": 16
+            },
+            "New York": {
+                "event_count": 14,
+                "total_severe_event_hours": 60,
+                "longest_severe_event_hours": 13
+            },
+            "Singapore": {
+                "event_count": 28,
+                "total_severe_event_hours": 30,
+                "longest_severe_event_hours": 2
+            },
+            "Tokyo": {
+                "event_count": 35,
+                "total_severe_event_hours": 131,
+                "longest_severe_event_hours": 9
+            }
+        }
+    },
+    "hourly_profile_analysis": {
+        "records": 144,
+        "hours_analyzed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+        ]
+    },
+    "intelligence_findings": {
+        "highest_severe_percentage_city": {
+            "city": "New Delhi",
+            "percentage": 8.3447
+        },
+        "highest_favorable_percentage_city": {
+            "city": "New York",
+            "percentage": 59.3265
+        },
+        "overall_severe_percentage": 2.5723,
+        "overall_favorable_percentage": 37.1233
+    },
+    "validation": {
+        "total_checks": 11,
+        "passed": 11,
+        "failed": 0,
+        "checks": [
+            {
+                "check": "Dataset contains records",
+                "status": "PASS",
+                "details": "Records: 52560"
+            },
+            {
+                "check": "All required columns present",
+                "status": "PASS",
+                "details": "Required columns: 11"
+            },
+            {
+                "check": "Environmental states valid",
+                "status": "PASS",
+                "details": "Allowed states: favorable, moderate, severe"
+            },
+            {
+                "check": "Timestamp values valid",
+                "status": "PASS",
+                "details": "All timestamps parsed successfully"
+            },
+            {
+                "check": "City summary generated",
+                "status": "PASS",
+                "details": "Cities: 6"
+            },
+            {
+                "check": "Monthly analytics generated",
+                "status": "PASS",
+                "details": "Monthly records: 72"
+            },
+            {
+                "check": "Transition counts consistent",
+                "status": "PASS",
+                "details": "Transitions are counted between consecutive records within each city"
+            },
+            {
+                "check": "Severe event records valid",
+                "status": "PASS",
+                "details": "Severe events: 294"
+            },
+            {
+                "check": "Hourly analytics generated",
+                "status": "PASS",
+                "details": "Hourly profiles: 144"
+            },
+            {
+                "check": "No duplicate city timestamps",
+                "status": "PASS",
+                "details": "Each city timestamp is unique"
+            },
+            {
+                "check": "Numeric environmental measurements valid",
+                "status": "PASS",
+                "details": "Available numeric measurements are finite"
+            }
+        ]
+    },
+    "outputs": {
+        "city_summary": "C:\\Users\\madhu\\OneDrive\\Desktop\\EcoTwin\\backend\\results\\city_intelligence_summary.csv",
+        "monthly_trends": "C:\\Users\\madhu\\OneDrive\\Desktop\\EcoTwin\\backend\\results\\monthly_state_trends.csv",
+        "transition_matrix": "C:\\Users\\madhu\\OneDrive\\Desktop\\EcoTwin\\backend\\results\\state_transition_matrix.csv",
+        "severe_events": "C:\\Users\\madhu\\OneDrive\\Desktop\\EcoTwin\\backend\\results\\severe_event_analysis.csv",
+        "hourly_profile": "C:\\Users\\madhu\\OneDrive\\Desktop\\EcoTwin\\backend\\results\\hourly_state_profile.csv",
+        "validation_report": "C:\\Users\\madhu\\OneDrive\\Desktop\\EcoTwin\\backend\\results\\environmental_analytics_validation.json"
+    }
+}

@@ -1,0 +1,62 @@
+{
+    "total_checks": 11,
+    "passed": 11,
+    "failed": 0,
+    "checks": [
+        {
+            "check": "Dataset contains records",
+            "status": "PASS",
+            "details": "Records: 52560"
+        },
+        {
+            "check": "All required columns present",
+            "status": "PASS",
+            "details": "Required columns: 11"
+        },
+        {
+            "check": "Environmental states valid",
+            "status": "PASS",
+            "details": "Allowed states: favorable, moderate, severe"
+        },
+        {
+            "check": "Timestamp values valid",
+            "status": "PASS",
+            "details": "All timestamps parsed successfully"
+        },
+        {
+            "check": "City summary generated",
+            "status": "PASS",
+            "details": "Cities: 6"
+        },
+        {
+            "check": "Monthly analytics generated",
+            "status": "PASS",
+            "details": "Monthly records: 72"
+        },
+        {
+            "check": "Transition counts consistent",
+            "status": "PASS",
+            "details": "Transitions are counted between consecutive records within each city"
+        },
+        {
+            "check": "Severe event records valid",
+            "status": "PASS",
+            "details": "Severe events: 294"
+        },
+        {
+            "check": "Hourly analytics generated",
+            "status": "PASS",
+            "details": "Hourly profiles: 144"
+        },
+        {
+            "check": "No duplicate city timestamps",
+            "status": "PASS",
+            "details": "Each city timestamp is unique"
+        },
+        {
+            "check": "Numeric environmental measurements valid",
+            "status": "PASS",
+            "details": "Available numeric measurements are finite"
+        }
+    ]
+}
